@@ -38,49 +38,49 @@
   },
   "payout_fbs_qty": 159,
   "spp_share": 0.2461,
-  "logistics_per_order": 4.26,
+  "logistics_per_order": 4.24,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
-  "logistics_events_per_order": 0.086,
+  "logistics_events_per_order": 0.085,
   "logistics_source": "FBS кабинета",
-  "handling_per_order": 3.7,
-  "penalty_per_order": 13.95,
+  "handling_per_order": 3.69,
+  "penalty_per_order": 13.9,
   "storage_per_order": 0.0,
-  "buyout_of_raw": 0.2877,
+  "buyout_of_raw": 0.2901,
   "buyout_source": "FBS кабинета",
   "source": "FBS кабинета — у бренда EPIC LOVE когорта ещё не дозрела",
   "cohort_whole": {
    "tag": "FBS кабинета",
    "window": "2026-11-01—2026-11-14",
-   "orders_raw": 292,
-   "bought": 84,
-   "buyout_of_raw": 0.2877
+   "orders_raw": 293,
+   "bought": 85,
+   "buyout_of_raw": 0.2901
   },
   "cohort_fbs": {
    "tag": "FBS кабинета",
    "window": "2026-11-01—2026-11-14",
-   "orders_raw": 292,
-   "bought": 84,
-   "buyout_of_raw": 0.2877
+   "orders_raw": 293,
+   "bought": 85,
+   "buyout_of_raw": 0.2901
   },
   "cohort_brand": null,
   "cost_brand": null,
   "cost_cabinet": {
    "tag": "FBS кабинета",
    "window": "2026-11-01—2026-11-14",
-   "orders_raw": 292,
-   "logistics_per_order": 4.26,
+   "orders_raw": 293,
+   "logistics_per_order": 4.24,
    "deliveries": 25,
    "returns": 0,
-   "events_per_order": 0.086,
-   "handling_per_order": 3.7,
-   "penalty_per_order": 13.95,
+   "events_per_order": 0.085,
+   "handling_per_order": 3.69,
+   "penalty_per_order": 13.9,
    "storage_per_order": 0.0,
    "sale_qty": 76,
    "payout_share": 0.6218,
    "spp_share": 0.2327
   },
   "covered_to": "2026-11-22",
-  "updated_at": "2026-11-28T00:57:08+03:00"
+  "updated_at": "2026-11-28T23:29:40+03:00"
  }
 }
