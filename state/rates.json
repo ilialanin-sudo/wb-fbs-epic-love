@@ -1,18 +1,17 @@
 {
  "el": {
   "return_lag": null,
-  "payout_share": 0.6218,
-  "payout_source": "FBS кабинета, 159 шт продаж",
+  "payout_share": 0.6217,
+  "payout_source": "FBS кабинета, 136 шт продаж",
   "payout_fbs": {
    "tag": "FBS кабинета",
-   "qty": 159,
-   "payout_share": 0.6218,
-   "kept_share": 0.3782,
-   "spp_share": 0.2461,
-   "spp_compensated": 0.8248,
+   "qty": 136,
+   "payout_share": 0.6217,
+   "kept_share": 0.3783,
+   "spp_share": 0.2424,
+   "spp_compensated": 0.8205,
    "base_commission_pct": 35.0,
    "weeks": [
-    "2026-10-26",
     "2026-11-01",
     "2026-11-02",
     "2026-11-09",
@@ -22,22 +21,21 @@
   "payout_brand": null,
   "payout_whole": {
    "tag": "FBS кабинета",
-   "qty": 159,
-   "payout_share": 0.6218,
-   "kept_share": 0.3782,
-   "spp_share": 0.2461,
-   "spp_compensated": 0.8248,
+   "qty": 136,
+   "payout_share": 0.6217,
+   "kept_share": 0.3783,
+   "spp_share": 0.2424,
+   "spp_compensated": 0.8205,
    "base_commission_pct": 35.0,
    "weeks": [
-    "2026-10-26",
     "2026-11-01",
     "2026-11-02",
     "2026-11-09",
     "2026-11-16"
    ]
   },
-  "payout_fbs_qty": 159,
-  "spp_share": 0.2461,
+  "payout_fbs_qty": 136,
+  "spp_share": 0.2424,
   "logistics_per_order": 4.24,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
@@ -46,22 +44,22 @@
   "handling_per_order": 3.69,
   "penalty_per_order": 13.9,
   "storage_per_order": 0.0,
-  "buyout_of_raw": 0.2901,
+  "buyout_of_raw": 0.2935,
   "buyout_source": "FBS кабинета",
   "source": "FBS кабинета — у бренда EPIC LOVE когорта ещё не дозрела",
   "cohort_whole": {
    "tag": "FBS кабинета",
    "window": "2026-11-01—2026-11-14",
    "orders_raw": 293,
-   "bought": 85,
-   "buyout_of_raw": 0.2901
+   "bought": 86,
+   "buyout_of_raw": 0.2935
   },
   "cohort_fbs": {
    "tag": "FBS кабинета",
    "window": "2026-11-01—2026-11-14",
    "orders_raw": 293,
-   "bought": 85,
-   "buyout_of_raw": 0.2901
+   "bought": 86,
+   "buyout_of_raw": 0.2935
   },
   "cohort_brand": null,
   "cost_brand": null,
@@ -81,6 +79,6 @@
    "spp_share": 0.2327
   },
   "covered_to": "2026-11-22",
-  "updated_at": "2026-11-28T23:29:40+03:00"
+  "updated_at": "2026-11-29T20:59:11+03:00"
  }
 }
