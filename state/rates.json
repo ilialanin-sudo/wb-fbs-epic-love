@@ -1,15 +1,15 @@
 {
  "el": {
   "return_lag": null,
-  "payout_share": 0.6214,
-  "payout_source": "FBS кабинета, 161 шт продаж",
+  "payout_share": 0.6216,
+  "payout_source": "FBS кабинета, 142 шт продаж",
   "payout_fbs": {
    "tag": "FBS кабинета",
-   "qty": 161,
-   "payout_share": 0.6214,
-   "kept_share": 0.3786,
-   "spp_share": 0.2403,
-   "spp_compensated": 0.818,
+   "qty": 142,
+   "payout_share": 0.6216,
+   "kept_share": 0.3784,
+   "spp_share": 0.2364,
+   "spp_compensated": 0.814,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-02",
@@ -21,11 +21,11 @@
   "payout_brand": null,
   "payout_whole": {
    "tag": "FBS кабинета",
-   "qty": 161,
-   "payout_share": 0.6214,
-   "kept_share": 0.3786,
-   "spp_share": 0.2403,
-   "spp_compensated": 0.818,
+   "qty": 142,
+   "payout_share": 0.6216,
+   "kept_share": 0.3784,
+   "spp_share": 0.2364,
+   "spp_compensated": 0.814,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-02",
@@ -34,8 +34,8 @@
     "2026-11-23"
    ]
   },
-  "payout_fbs_qty": 161,
-  "spp_share": 0.2403,
+  "payout_fbs_qty": 142,
+  "spp_share": 0.2364,
   "logistics_per_order": 6.88,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
@@ -44,22 +44,22 @@
   "handling_per_order": 5.53,
   "penalty_per_order": 17.7,
   "storage_per_order": 0.0,
-  "buyout_of_raw": 0.298,
+  "buyout_of_raw": 0.302,
   "buyout_source": "FBS кабинета",
   "source": "FBS кабинета — у бренда EPIC LOVE когорта ещё не дозрела",
   "cohort_whole": {
    "tag": "FBS кабинета",
    "window": "2026-11-08—2026-11-21",
    "orders_raw": 255,
-   "bought": 76,
-   "buyout_of_raw": 0.298
+   "bought": 77,
+   "buyout_of_raw": 0.302
   },
   "cohort_fbs": {
    "tag": "FBS кабинета",
    "window": "2026-11-08—2026-11-21",
    "orders_raw": 255,
-   "bought": 76,
-   "buyout_of_raw": 0.298
+   "bought": 77,
+   "buyout_of_raw": 0.302
   },
   "cohort_brand": null,
   "cost_brand": null,
@@ -79,6 +79,6 @@
    "spp_share": 0.2472
   },
   "covered_to": "2026-11-29",
-  "updated_at": "2026-11-30T20:28:43+03:00"
+  "updated_at": "2026-12-02T08:02:11+03:00"
  }
 }
