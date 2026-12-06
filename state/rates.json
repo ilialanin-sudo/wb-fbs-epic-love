@@ -2,14 +2,14 @@
  "el": {
   "return_lag": null,
   "payout_share": 0.6215,
-  "payout_source": "FBS кабинета, 129 шт продаж",
+  "payout_source": "FBS кабинета, 124 шт продаж",
   "payout_fbs": {
    "tag": "FBS кабинета",
-   "qty": 129,
+   "qty": 124,
    "payout_share": 0.6215,
    "kept_share": 0.3785,
-   "spp_share": 0.2349,
-   "spp_compensated": 0.8122,
+   "spp_share": 0.2354,
+   "spp_compensated": 0.8128,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-02",
@@ -21,11 +21,11 @@
   "payout_brand": null,
   "payout_whole": {
    "tag": "FBS кабинета",
-   "qty": 129,
+   "qty": 124,
    "payout_share": 0.6215,
    "kept_share": 0.3785,
-   "spp_share": 0.2349,
-   "spp_compensated": 0.8122,
+   "spp_share": 0.2354,
+   "spp_compensated": 0.8128,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-02",
@@ -34,8 +34,8 @@
     "2026-11-23"
    ]
   },
-  "payout_fbs_qty": 129,
-  "spp_share": 0.2349,
+  "payout_fbs_qty": 124,
+  "spp_share": 0.2354,
   "logistics_per_order": 6.88,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
@@ -79,6 +79,6 @@
    "spp_share": 0.2472
   },
   "covered_to": "2026-11-29",
-  "updated_at": "2026-12-05T06:16:25+03:00"
+  "updated_at": "2026-12-06T04:47:18+03:00"
  }
 }
