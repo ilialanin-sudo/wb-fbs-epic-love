@@ -5,11 +5,11 @@
   "payout_source": "продаж в финотчёте пока мало",
   "payout_fbs": {
    "tag": "FBS кабинета",
-   "qty": 21,
-   "payout_share": 0.6236,
-   "kept_share": 0.3764,
-   "spp_share": 0.2182,
-   "spp_compensated": 0.7976,
+   "qty": 13,
+   "payout_share": 0.6239,
+   "kept_share": 0.3761,
+   "spp_share": 0.2079,
+   "spp_compensated": 0.7876,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-23",
@@ -22,11 +22,11 @@
   "payout_brand": null,
   "payout_whole": {
    "tag": "FBS кабинета",
-   "qty": 21,
-   "payout_share": 0.6236,
-   "kept_share": 0.3764,
-   "spp_share": 0.2182,
-   "spp_compensated": 0.7976,
+   "qty": 13,
+   "payout_share": 0.6239,
+   "kept_share": 0.3761,
+   "spp_share": 0.2079,
+   "spp_compensated": 0.7876,
    "base_commission_pct": 35.0,
    "weeks": [
     "2026-11-23",
@@ -36,8 +36,8 @@
     "2026-12-14"
    ]
   },
-  "payout_fbs_qty": 21,
-  "spp_share": 0.2182,
+  "payout_fbs_qty": 13,
+  "spp_share": 0.2079,
   "logistics_per_order": 20.09,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
@@ -81,6 +81,6 @@
    "spp_share": 0.2194
   },
   "covered_to": "2026-12-20",
-  "updated_at": "2026-12-25T18:37:16+03:00"
+  "updated_at": "2026-12-26T16:44:03+03:00"
  }
 }
