@@ -5,82 +5,82 @@
   "payout_source": "продаж в финотчёте пока мало",
   "payout_fbs": {
    "tag": "FBS кабинета",
-   "qty": 7,
-   "payout_share": 0.6267,
-   "kept_share": 0.3733,
-   "spp_share": 0.2049,
-   "spp_compensated": 0.7883,
+   "qty": 5,
+   "payout_share": 0.6218,
+   "kept_share": 0.3782,
+   "spp_share": 0.2083,
+   "spp_compensated": 0.7854,
    "base_commission_pct": 35.0,
    "weeks": [
-    "2026-11-23",
     "2026-11-30",
     "2026-12-01",
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ]
   },
   "payout_brand": null,
   "payout_whole": {
    "tag": "FBS кабинета",
-   "qty": 7,
-   "payout_share": 0.6267,
-   "kept_share": 0.3733,
-   "spp_share": 0.2049,
-   "spp_compensated": 0.7883,
+   "qty": 5,
+   "payout_share": 0.6218,
+   "kept_share": 0.3782,
+   "spp_share": 0.2083,
+   "spp_compensated": 0.7854,
    "base_commission_pct": 35.0,
    "weeks": [
-    "2026-11-23",
     "2026-11-30",
     "2026-12-01",
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-21"
    ]
   },
-  "payout_fbs_qty": 7,
-  "spp_share": 0.2049,
-  "logistics_per_order": 20.09,
+  "payout_fbs_qty": 5,
+  "spp_share": 0.2083,
+  "logistics_per_order": 0.0,
   "logistics_fwd_per_order": null,
   "logistics_back_per_order": null,
-  "logistics_events_per_order": 0.091,
+  "logistics_events_per_order": 0.0,
   "logistics_source": "FBS кабинета",
-  "handling_per_order": 4.55,
-  "penalty_per_order": 733.09,
+  "handling_per_order": 2.5,
+  "penalty_per_order": 1568.0,
   "storage_per_order": 0.0,
-  "buyout_of_raw": 0.0909,
+  "buyout_of_raw": 0.0,
   "buyout_source": "FBS кабинета",
   "source": "FBS кабинета — у бренда EPIC LOVE когорта ещё не дозрела",
   "cohort_whole": {
    "tag": "FBS кабинета",
-   "window": "2026-11-29—2026-12-12",
-   "orders_raw": 11,
-   "bought": 1,
-   "buyout_of_raw": 0.0909
+   "window": "2026-12-06—2026-12-19",
+   "orders_raw": 4,
+   "bought": 0,
+   "buyout_of_raw": 0.0
   },
   "cohort_fbs": {
    "tag": "FBS кабинета",
-   "window": "2026-11-29—2026-12-12",
-   "orders_raw": 11,
-   "bought": 1,
-   "buyout_of_raw": 0.0909
+   "window": "2026-12-06—2026-12-19",
+   "orders_raw": 4,
+   "bought": 0,
+   "buyout_of_raw": 0.0
   },
   "cohort_brand": null,
   "cost_brand": null,
   "cost_cabinet": {
    "tag": "FBS кабинета",
-   "window": "2026-11-29—2026-12-12",
-   "orders_raw": 11,
-   "logistics_per_order": 20.09,
-   "deliveries": 1,
+   "window": "2026-12-06—2026-12-19",
+   "orders_raw": 4,
+   "logistics_per_order": 0.0,
+   "deliveries": 0,
    "returns": 0,
-   "events_per_order": 0.091,
-   "handling_per_order": 4.55,
-   "penalty_per_order": 733.09,
+   "events_per_order": 0.0,
+   "handling_per_order": 2.5,
+   "penalty_per_order": 1568.0,
    "storage_per_order": 0.0,
-   "sale_qty": 1,
-   "payout_share": 0.6188,
-   "spp_share": 0.2194
+   "sale_qty": 0,
+   "payout_share": null,
+   "spp_share": null
   },
-  "covered_to": "2026-12-20",
-  "updated_at": "2026-12-27T17:48:11+03:00"
+  "covered_to": "2026-12-27",
+  "updated_at": "2026-12-28T23:44:34+03:00"
  }
 }
